@@ -1,0 +1,19 @@
+{
+  "name": "oncall-agent-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173"
+  },
+  "dependencies": {
+    "@vitejs/plugin-vue": "^6.0.3",
+    "highlight.js": "^11.11.1",
+    "marked": "^17.0.1",
+    "vite": "^7.3.0",
+    "vue": "^3.5.26"
+  },
+  "devDependencies": {}
+}

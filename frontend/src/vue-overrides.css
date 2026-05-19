@@ -1,0 +1,29 @@
+#app {
+    min-height: 100vh;
+}
+
+.mode-selector-wrapper.active .mode-dropdown,
+.tools-btn-wrapper.active .tools-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.history-item.active {
+    background: rgba(26, 115, 232, 0.12);
+}
+
+.message-content-wrapper {
+    width: auto;
+}
+
+.message.assistant.aiops-message .message-content {
+    background: rgba(26, 115, 232, 0.05);
+    border: 1px solid rgba(26, 115, 232, 0.2);
+}
+
+@media (max-width: 768px) {
+    .app-layout {
+        min-width: 760px;
+    }
+}
